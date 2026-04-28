@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d2" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d1" for="node" attr.name="ontology_id" attr.type="string" />
+  <key id="d0" for="node" attr.name="type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Patient1">
+      <data key="d0">Patient</data>
+    </node>
+    <node id="breath">
+      <data key="d1">UNKNOWN</data>
+      <data key="d0">symptoms</data>
+    </node>
+    <node id="pain">
+      <data key="d1">UNKNOWN</data>
+      <data key="d0">symptoms</data>
+    </node>
+    <node id="Hypertension">
+      <data key="d1">SNOMED:38341003</data>
+      <data key="d0">conditions</data>
+    </node>
+    <node id="Type 2 Diabetes Mellitus">
+      <data key="d1">SNOMED:44054006</data>
+      <data key="d0">conditions</data>
+    </node>
+    <node id="Metformin">
+      <data key="d1">DRUGBANK:DB00331</data>
+      <data key="d0">drugs</data>
+    </node>
+    <node id="Aspirin">
+      <data key="d1">DRUGBANK:DB00945</data>
+      <data key="d0">drugs</data>
+    </node>
+    <edge source="Patient1" target="breath">
+      <data key="d2">HAS_SYMPTOM</data>
+    </edge>
+    <edge source="Patient1" target="pain">
+      <data key="d2">HAS_SYMPTOM</data>
+    </edge>
+    <edge source="Patient1" target="Hypertension">
+      <data key="d2">HAS_CONDITION</data>
+    </edge>
+    <edge source="Patient1" target="Type 2 Diabetes Mellitus">
+      <data key="d2">HAS_CONDITION</data>
+    </edge>
+    <edge source="Patient1" target="Metformin">
+      <data key="d2">TAKES_DRUG</data>
+    </edge>
+    <edge source="Patient1" target="Aspirin">
+      <data key="d2">TAKES_DRUG</data>
+    </edge>
+  </graph>
+</graphml>

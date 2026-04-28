@@ -1,0 +1,3 @@
+Patient presents with chest pain and shortness of breath.
+History of hypertension and type 2 diabetes.
+Prescribed metformin and aspirin.
